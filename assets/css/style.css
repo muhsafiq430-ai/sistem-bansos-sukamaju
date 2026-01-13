@@ -1,0 +1,116 @@
+/* --- GOOGLE FONT (Opsional tapi disarankan agar modern) --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* --- GLOBAL STYLE --- */
+body {
+    font-family: 'Poppins', sans-serif, Arial; /* Menggunakan font modern */
+    background-color: #f4f6f9; /* Latar belakang abu-abu sangat muda (tidak putih silau) */
+    color: #444; /* Warna teks tidak hitam pekat, agar lembut */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #2c3e50; /* Warna judul lebih gelap */
+    font-weight: 600;
+}
+
+/* --- NAVBAR (BAGIAN ATAS) YANG LEBIH CANTIK --- */
+.bg-primary {
+    /* Mengganti biru kaku menjadi Gradasi Biru Modern */
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Bayangan lembut di bawah navbar */
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px; /* Jarak antar huruf sedikit diperlebar */
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: all 0.3s ease; /* Efek halus saat kursor diarahkan */
+}
+
+.nav-link:hover {
+    transform: translateY(-2px); /* Sedikit naik saat disorot */
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* --- CARD (KOTAK KONTEN) YANG "FRIENDLY" --- */
+.card {
+    border: none !important; /* Menghilangkan garis pinggir tajam */
+    border-radius: 15px !important; /* Sudut tumpul yang ramah */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05); /* Efek melayang lembut */
+    overflow: hidden; /* Agar sudut tumpul rapi */
+    transition: all 0.3s ease;
+}
+
+/* Efek saat card disorot mouse (Opsional, agar interaktif) */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    background-color: #fff !important; /* Header putih bersih */
+    border-bottom: 2px solid #f0f2f5 !important;
+    padding: 20px 25px !important;
+}
+
+.card-header h4, .card-header h5, .card-header h6 {
+    margin-bottom: 0;
+    color: #3498db; /* Judul card berwarna biru tema */
+    font-weight: 700;
+}
+
+.card-body {
+    padding: 25px !important;
+}
+
+/* --- TOMBOL-TOMBOL (BUTTONS) --- */
+.btn {
+    border-radius: 10px !important; /* Tombol tumpul */
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.3s;
+    box-shadow: 0 4px 6px rgba(50,50,93,.11), 0 1px 3px rgba(0,0,0,.08);
+}
+
+.btn-primary {
+    background-color: #3498db;
+    border-color: #3498db;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    box-shadow: 0 7px 14px rgba(50,50,93,.1), 0 3px 6px rgba(0,0,0,.08);
+    transform: translateY(-2px);
+}
+
+/* Tombol kecil di tabel */
+.btn-sm {
+    padding: 5px 10px;
+    border-radius: 8px !important;
+    font-size: 0.85rem;
+}
+
+/* --- TABEL YANG LEBIH BERSIH --- */
+.table thead th {
+    background-color: #eef2f7; /* Header tabel abu-abu lembut */
+    color: #555;
+    border-top: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f0f8ff; /* Warna biru sangat muda saat baris disorot */
+}
+
+/* --- ALERT / PESAN NOTIFIKASI --- */
+.alert {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
